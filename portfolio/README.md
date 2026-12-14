@@ -26,3 +26,16 @@ Then visit http://localhost:8000.
 - `index.html`: page structure
 - `styles.css`: the design (colours and fonts are at the top)
 - `main.js`: fills the page from `content.js`
+
+## Publish online (GitHub Pages)
+
+The workflow in `.github/workflows/pages.yml` publishes this folder every time
+`portfolio/` changes on `main`. The site's address is
+https://pritishbad0001.github.io/pritishbad0001/
+
+One-time setup on GitHub:
+
+1. **Settings → General → Default branch:** set it to `main`.
+2. **Settings → Pages → Build and deployment → Source:** choose **GitHub Actions**.
+3. **Actions tab → Deploy portfolio to GitHub Pages → Run workflow** to publish
+   the first time.
