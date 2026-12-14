@@ -64,6 +64,41 @@ Use these unless I say otherwise or the project clearly needs something else:
 - One logical change per commit.
 - Don't push to `main` directly or open pull requests unless I ask.
 
+## Installed tools
+
+### Skills (`.claude/skills/`)
+
+Copied from [anthropics/skills](https://github.com/anthropics/skills)
+(Apache 2.0, see each folder's `LICENSE.txt`). Use them when the task fits:
+
+- `frontend-design` — distinctive, polished UI design for websites and apps
+- `webapp-testing` — test local web apps with Playwright (screenshots, logs)
+- `mcp-builder` — build new MCP servers in Python or TypeScript
+- `algorithmic-art` — generative art with p5.js
+- `theme-factory` — ready-made color and font themes for pages and slides
+
+To update them, copy the newer folder from that repo over the old one.
+
+### MCP servers (`.mcp.json`)
+
+From [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers).
+None need API keys.
+
+- `memory` — a knowledge graph stored in `.claude/memory.jsonl`. Save lasting
+  facts about me and my projects here, and commit the file so it carries over
+  between sessions. Never store secrets in it.
+- `sequential-thinking` — step-by-step planning for harder problems
+- `fetch` — read web pages as text
+
+### References (read when useful, not installed)
+
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)
+  — Claude Code commands, hooks and workflows from other users
+- [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks)
+  — recipes for projects that call the Claude API
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)
+  — project ideas and step-by-step build guides
+
 ## Projects
 
 <!-- Claude: add one line per project as they are created. -->
