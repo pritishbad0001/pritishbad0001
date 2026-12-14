@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pritish</title>
+  <meta name="description" content="Pritish: entrepreneur. Ventures, what I help with, and how to get in touch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top" data-field="name"></a>
+    <nav aria-label="Sections">
+      <a href="#ventures">Ventures</a>
+      <a href="#help">How I help</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <h1 class="statement" data-field="statement"></h1>
+      <p class="now" data-field="now"></p>
+      <a class="button" id="hero-email" href="#contact">Email me</a>
+    </section>
+
+    <section class="ventures wrap" id="ventures" aria-labelledby="ventures-title">
+      <h2 id="ventures-title">Ventures</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section class="help wrap" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">How I can help</h2>
+      <div class="help-grid" id="services"></div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about-grid">
+        <div class="about-text" id="about-text"></div>
+        <dl class="facts" id="facts"></dl>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p class="contact-lead">The quickest way to reach me is email. I reply within a couple of days.</p>
+      <a class="email" id="email-link" href="#"></a>
+      <ul class="links" id="links"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>&copy; <span id="year"></span> <span data-field="name"></span></p>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
