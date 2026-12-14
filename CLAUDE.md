@@ -102,4 +102,4 @@ None need API keys.
 ## Projects
 
 <!-- Claude: add one line per project as they are created. -->
-_None yet._
+- `portfolio/`: personal portfolio website (plain HTML/CSS/JS). Text lives in `portfolio/content.js`.
