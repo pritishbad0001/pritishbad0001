@@ -5,7 +5,7 @@
 
 ## Summary
 - 11 nodes · 14 edges · 3 communities (1 shown, 2 thin omitted)
-- Extraction: 0% EXTRACTED · 100% INFERRED · 0% AMBIGUOUS · INFERRED: 14 edges (avg confidence: 1.0)
+- Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edge (avg confidence: 0.95)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -44,7 +44,7 @@ Nodes (4): About section, Contact section, How I can help section, Ventures sect
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Are the 2 inferred relationships involving `styles.css` (e.g. with `index.html` and `README.md`) actually correct?**
-  _`styles.css` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **Is the one inferred relationship (`main.js` fills `index.html`) correct?**
+  _The `styles.css` links were checked against the source and are EXTRACTED._
 - **What connects `GitHub Pages deploy workflow`, `Ventures section`, `How I can help section` to the rest of the system?**
   _5 weakly-connected nodes found - possible documentation gaps or missing edges._
