@@ -1,0 +1,294 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "site_files",
+        "label": "Portfolio site files",
+        "nodes": [
+          "index",
+          "content",
+          "main",
+          "styles"
+        ],
+        "relation": "form the static site",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "README.md"
+      }
+    ],
+    "schema_version": 1,
+    "graphify_version": "0.9.130"
+  },
+  "nodes": [
+    {
+      "id": "content",
+      "label": "content.js",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "Content and Rendering",
+      "file_type": "code",
+      "norm_label": "content.js",
+      "source_file": "content.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "main",
+      "label": "main.js",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "Content and Rendering",
+      "file_type": "code",
+      "norm_label": "main.js",
+      "source_file": "main.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "sec_about",
+      "label": "About section",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "Page Structure",
+      "file_type": "concept",
+      "norm_label": "about section",
+      "source_file": "index.html",
+      "source_location": "L35"
+    },
+    {
+      "id": "sec_contact",
+      "label": "Contact section",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "Page Structure",
+      "file_type": "concept",
+      "norm_label": "contact section",
+      "source_file": "index.html",
+      "source_location": "L43"
+    },
+    {
+      "id": "sec_help",
+      "label": "How I can help section",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "Page Structure",
+      "file_type": "concept",
+      "norm_label": "how i can help section",
+      "source_file": "index.html",
+      "source_location": "L30"
+    },
+    {
+      "id": "sec_ventures",
+      "label": "Ventures section",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "Page Structure",
+      "file_type": "concept",
+      "norm_label": "ventures section",
+      "source_file": "index.html",
+      "source_location": "L25"
+    },
+    {
+      "id": "index",
+      "label": "index.html",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "Page Structure",
+      "file_type": "document",
+      "norm_label": "index.html",
+      "source_file": "index.html",
+      "source_location": "L1"
+    },
+    {
+      "id": "styles",
+      "label": "styles.css",
+      "_origin": "semantic",
+      "community": 1,
+      "community_name": "Docs and Publishing",
+      "file_type": "code",
+      "norm_label": "styles.css",
+      "source_file": "index.html",
+      "source_location": "L11"
+    },
+    {
+      "id": "github_pages",
+      "label": "GitHub Pages deploy workflow",
+      "_origin": "semantic",
+      "community": 1,
+      "community_name": "Docs and Publishing",
+      "file_type": "concept",
+      "norm_label": "github pages deploy workflow",
+      "rationale": "Publishes the portfolio folder on every change to main; needs default branch set to main",
+      "source_file": "README.md",
+      "source_location": "L30"
+    },
+    {
+      "id": "readme",
+      "label": "README.md",
+      "_origin": "semantic",
+      "community": 1,
+      "community_name": "Docs and Publishing",
+      "file_type": "document",
+      "norm_label": "readme.md",
+      "source_file": "README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "no_build",
+      "label": "No-build plain HTML/CSS/JS design",
+      "_origin": "semantic",
+      "community": 1,
+      "community_name": "Docs and Publishing",
+      "file_type": "rationale",
+      "norm_label": "no-build plain html/css/js design",
+      "rationale": "Keeps site editable without tooling; all text lives in content.js",
+      "source_file": "README.md",
+      "source_location": "L4"
+    }
+  ],
+  "links": [
+    {
+      "source": "main",
+      "target": "index",
+      "relation": "fills_page",
+      "_origin": "semantic",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "main.js"
+    },
+    {
+      "source": "index",
+      "target": "sec_about",
+      "relation": "contains",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "source": "index",
+      "target": "sec_contact",
+      "relation": "contains",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "source": "index",
+      "target": "sec_help",
+      "relation": "contains",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "source": "index",
+      "target": "sec_ventures",
+      "relation": "contains",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "source": "readme",
+      "target": "content",
+      "relation": "documents",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "readme",
+      "target": "github_pages",
+      "relation": "documents",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "readme",
+      "target": "index",
+      "relation": "documents",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "readme",
+      "target": "main",
+      "relation": "documents",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "readme",
+      "target": "no_build",
+      "relation": "documents",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "readme",
+      "target": "styles",
+      "relation": "documents",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "index",
+      "target": "content",
+      "relation": "loads_script",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "source": "index",
+      "target": "styles",
+      "relation": "loads_stylesheet",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "source": "main",
+      "target": "content",
+      "relation": "reads_data_from",
+      "_origin": "semantic",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main.js"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "site_files",
+      "label": "Portfolio site files",
+      "nodes": [
+        "index",
+        "content",
+        "main",
+        "styles"
+      ],
+      "relation": "form the static site",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    }
+  ],
+  "built_at_commit": "b9c952e10e7c02e9e86e8060a3cdbdb150bf9d84"
+}
