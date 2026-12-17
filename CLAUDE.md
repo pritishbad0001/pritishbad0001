@@ -41,9 +41,13 @@ Use these unless I say otherwise or the project clearly needs something else:
 
 ## How to work
 
-0. **For every request, before anything else:** (a) run the `prompt-engineer`
-   skill to refine my request into a better prompt, then (b) check which
-   plugins, connectors or skills could help and use them, then (c) do the task.
+0. **For any non-trivial task** (building, writing documents, research,
+   multi-step work), before anything else: (a) run the `prompt-engineer`
+   skill to refine my request into a better prompt, asking me questions only
+   if the answer would change the result, then (b) check which plugins,
+   connectors or skills could help and use them, then (c) do the task.
+   **Skip this** for quick questions and one-line fixes, and say you skipped
+   it. If I name a tool, use it.
 1. **Plan briefly first** for anything bigger than a small fix: say what you'll
    build and which files you'll create.
 2. **Build the smallest working version first**, then improve it.
