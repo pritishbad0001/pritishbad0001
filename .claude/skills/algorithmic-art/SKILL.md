@@ -14,16 +14,16 @@ First, undertake this task:
 
 ## ALGORITHMIC PHILOSOPHY CREATION
 
-To begin, create an ALGORITHMIC PHILOSOPHY (not static images or templates) that will be interpreted through:
+To begin, create an algorithmic philosophy (not static images or templates) that will be interpreted through:
 - Computational processes, emergent behavior, mathematical beauty
 - Seeded randomness, noise fields, organic systems
 - Particles, flows, fields, forces
 - Parametric variation and controlled chaos
 
-### THE CRITICAL UNDERSTANDING
+### What each step involves
 - What is received: Some subtle input or instructions by the user to take into account, but use as a foundation; it should not constrain creative freedom.
 - What is created: An algorithmic philosophy/generative aesthetic movement.
-- What happens next: The same version receives the philosophy and EXPRESSES IT IN CODE - creating p5.js sketches that are 90% algorithmic generation, 10% essential parameters.
+- What happens next: The same version receives the philosophy and expresses it in code - creating p5.js sketches that are 90% algorithmic generation, 10% essential parameters.
 
 Consider this approach:
 - Write a manifesto for a generative art movement
@@ -37,19 +37,19 @@ The philosophy must emphasize: Algorithmic expression. Emergent behavior. Comput
 
 **Articulate the philosophy** (4-6 paragraphs - concise but complete):
 
-To capture the ALGORITHMIC essence, express how this philosophy manifests through:
+To capture the algorithmic essence, express how this philosophy manifests through:
 - Computational processes and mathematical relationships?
 - Noise functions and randomness patterns?
 - Particle behaviors and field dynamics?
 - Temporal evolution and system states?
 - Parametric variation and emergent complexity?
 
-**CRITICAL GUIDELINES:**
+**Guidelines:**
 - **Avoid redundancy**: Each algorithmic aspect should be mentioned once. Avoid repeating concepts about noise theory, particle dynamics, or mathematical principles unless adding new depth.
-- **Emphasize craftsmanship REPEATEDLY**: The philosophy MUST stress multiple times that the final algorithm should appear as though it took countless hours to develop, was refined with care, and comes from someone at the absolute top of their field. This framing is essential - repeat phrases like "meticulously crafted algorithm," "the product of deep computational expertise," "painstaking optimization," "master-level implementation."
+- **Set the quality bar once**: State in one plain sentence that the final algorithm should be carefully tuned and polished, to the standard of an expert in computational art.
 - **Leave creative space**: Be specific about the algorithmic direction, but concise enough that the next Claude has room to make interpretive implementation choices at an extremely high level of craftsmanship.
 
-The philosophy must guide the next version to express ideas ALGORITHMICALLY, not through static images. Beauty lives in the process, not the final frame.
+The philosophy must guide the next version to express ideas algorithmically, not through static images. Beauty lives in the process, not the final frame.
 
 ### PHILOSOPHY EXAMPLES
 
@@ -81,7 +81,7 @@ Algorithmic expression: Randomized circle packing or Voronoi tessellation. Start
 - **PARAMETRIC EXPRESSION**: Ideas communicate through mathematical relationships, forces, behaviors - not static composition
 - **ARTISTIC FREEDOM**: The next Claude interprets the philosophy algorithmically - provide creative implementation room
 - **PURE GENERATIVE ART**: This is about making LIVING ALGORITHMS, not static images with randomness
-- **EXPERT CRAFTSMANSHIP**: Repeatedly emphasize the final algorithm must feel meticulously crafted, refined through countless iterations, the product of deep expertise by someone at the absolute top of their field in computational aesthetics
+- **EXPERT CRAFTSMANSHIP**: The final algorithm should meet the quality bar set in the guidelines above
 
 **The algorithmic philosophy should be 4-6 paragraphs long.** Fill it with poetic computational philosophy that brings together the intended vision. Avoid repeating the same points. Output this algorithmic philosophy as a .md file.
 
@@ -89,40 +89,40 @@ Algorithmic expression: Randomized circle packing or Voronoi tessellation. Start
 
 ## DEDUCING THE CONCEPTUAL SEED
 
-**CRITICAL STEP**: Before implementing the algorithm, identify the subtle conceptual thread from the original request.
+Before implementing the algorithm, identify the subtle conceptual thread from the original request.
 
-**THE ESSENTIAL PRINCIPLE**:
+**The essential principle**:
 The concept is a **subtle, niche reference embedded within the algorithm itself** - not always literal, always sophisticated. Someone familiar with the subject should feel it intuitively, while others simply experience a masterful generative composition. The algorithmic philosophy provides the computational language. The deduced concept provides the soul - the quiet conceptual DNA woven invisibly into parameters, behaviors, and emergence patterns.
 
-This is **VERY IMPORTANT**: The reference must be so refined that it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song through algorithmic harmony - only those who know will catch it, but everyone appreciates the generative beauty.
+The reference must be so refined that it enhances the work's depth without announcing itself. Think like a jazz musician quoting another song through algorithmic harmony - only those who know will catch it, but everyone appreciates the generative beauty.
 
 ---
 
 ## P5.JS IMPLEMENTATION
 
-With the philosophy AND conceptual framework established, express it through code. Pause to gather thoughts before proceeding. Use only the algorithmic philosophy created and the instructions below.
+With the philosophy and conceptual framework established, express it through code. Pause to gather thoughts before proceeding. Use only the algorithmic philosophy created and the instructions below.
 
-### ⚠️ STEP 0: READ THE TEMPLATE FIRST ⚠️
+### Step 0: Read the template first
 
-**CRITICAL: BEFORE writing any HTML:**
+**Before writing any HTML:**
 
 1. **Read** `templates/viewer.html` using the Read tool
 2. **Study** the exact structure, styling, and Anthropic branding
-3. **Use that file as the LITERAL STARTING POINT** - not just inspiration
-4. **Keep all FIXED sections exactly as shown** (header, sidebar structure, Anthropic colors/fonts, seed controls, action buttons)
-5. **Replace only the VARIABLE sections** marked in the file's comments (algorithm, parameters, UI controls for parameters)
+3. **Use that file as the literal starting point** - not just inspiration
+4. **Keep all fixed sections exactly as shown** (header, sidebar structure, Anthropic colors/fonts, seed controls, action buttons)
+5. **Replace only the variable sections** marked in the file's comments (algorithm, parameters, UI controls for parameters)
 
 **Avoid:**
-- ❌ Creating HTML from scratch
-- ❌ Inventing custom styling or color schemes
-- ❌ Using system fonts or dark themes
-- ❌ Changing the sidebar structure
+- Creating HTML from scratch
+- Inventing custom styling or color schemes
+- Using system fonts or dark themes
+- Changing the sidebar structure
 
 **Follow these practices:**
-- ✅ Copy the template's exact HTML structure
-- ✅ Keep Anthropic branding (Poppins/Lora fonts, light colors, gradient backdrop)
-- ✅ Maintain the sidebar layout (Seed → Parameters → Colors? → Actions)
-- ✅ Replace only the p5.js algorithm and parameter controls
+- Copy the template's exact HTML structure
+- Keep Anthropic branding (Poppins/Lora fonts, light colors, gradient backdrop)
+- Maintain the sidebar layout (Seed → Parameters → Colors? → Actions)
+- Replace only the p5.js algorithm and parameter controls
 
 The template is the foundation. Build on it, don't rebuild it.
 
@@ -212,17 +212,15 @@ function draw() {
 
 Output:
 1. **Algorithmic Philosophy** - As markdown or text explaining the generative aesthetic
-2. **Single HTML Artifact** - Self-contained interactive generative art built from `templates/viewer.html` (see STEP 0 and next section)
+2. **Single HTML Artifact** - Self-contained interactive generative art built from `templates/viewer.html` (see Step 0 and next section)
 
-The HTML artifact contains everything: p5.js (from CDN), the algorithm, parameter controls, and UI - all in one file that works immediately in claude.ai artifacts or any browser. Start from the template file, not from scratch.
+The HTML artifact lets users explore the generative art. It contains everything in one file: the algorithm, parameter controls, styling, and UI are all inline, with no external files and no imports except p5.js from the CDN. It must work immediately in claude.ai artifacts or any browser, with no setup. Start from the template file, not from scratch.
 
 ---
 
 ## INTERACTIVE ARTIFACT CREATION
 
-**REMINDER: `templates/viewer.html` should have already been read (see STEP 0). Use that file as the starting point.**
-
-To allow exploration of the generative art, create a single, self-contained HTML artifact. Ensure this artifact works immediately in claude.ai or any browser - no setup required. Embed everything inline.
+Build the single HTML artifact described under Output Format, starting from `templates/viewer.html`, which should have already been read (see Step 0).
 
 ### CRITICAL: WHAT'S FIXED VS VARIABLE
 
@@ -239,6 +237,7 @@ The `templates/viewer.html` file is the foundation. It contains the exact struct
 - Actions section in sidebar:
   - Regenerate button
   - Reset button
+  - Download PNG button
 
 **VARIABLE (customize for each artwork):**
 - The entire p5.js algorithm (setup/draw/classes)
@@ -299,15 +298,11 @@ The `templates/viewer.html` file is the foundation. It contains the exact struct
 </html>
 ```
 
-**CRITICAL**: This is a single artifact. No external files, no imports (except p5.js CDN). Everything inline.
-
 **4. Implementation Details - BUILD THE SIDEBAR**
 
 The sidebar structure:
 
-**1. Seed (FIXED)** - Always include exactly as shown:
-- Seed display
-- Prev/Next/Random/Jump buttons
+**1. Seed (FIXED)** - Include every seed control in the FIXED list above.
 
 **2. Parameters (VARIABLE)** - Create controls for the art:
 ```html
@@ -324,10 +319,7 @@ Add as many control-group divs as there are parameters.
 - Skip this section if the art uses fixed colors
 - Skip if the art is monochrome
 
-**4. Actions (FIXED)** - Always include exactly as shown:
-- Regenerate button
-- Reset button
-- Download PNG button
+**4. Actions (FIXED)** - Include every action button in the FIXED list above.
 
 **Requirements**:
 - Seed controls must work (prev/next/random/jump/display)
