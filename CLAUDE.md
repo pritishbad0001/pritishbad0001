@@ -93,7 +93,9 @@ None need API keys.
 
 - `memory` — a knowledge graph stored in `.claude/memory.jsonl`. Save lasting
   facts about me and my projects here, and commit the file so it carries over
-  between sessions. Never store secrets in it.
+  between sessions. The file does not exist until the first save, which creates
+  it. If a save fails, write the fact in this file (`CLAUDE.md`) instead. Never
+  store secrets in either file.
 - `sequential-thinking` — step-by-step planning for harder problems
 - `fetch` — read web pages as text
 
