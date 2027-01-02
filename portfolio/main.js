@@ -10,10 +10,18 @@
   };
 
   document.querySelectorAll("[data-field]").forEach((node) => {
-    node.textContent = c[node.dataset.field] || "";
+    const text = c[node.dataset.field];
+    if (text) node.textContent = text;
+    else node.remove();
   });
   document.title = `${c.name}`;
   document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Drops a section and its menu link, so an empty one never shows a bare heading.
+  const removeSection = (id) => {
+    document.getElementById(id).remove();
+    document.querySelector(`nav a[href="#${id}"]`).remove();
+  };
 
   // Ventures timeline: each venture opens to show more detail.
   const timeline = document.getElementById("timeline");
@@ -70,10 +78,19 @@
     facts.append(row);
   });
 
+  const lead = document.getElementById("contact-lead");
+  if (c.contact.lead) lead.textContent = c.contact.lead;
+  else lead.remove();
+
   const email = document.getElementById("email-link");
-  email.textContent = c.contact.email;
-  email.href = `mailto:${c.contact.email}`;
-  document.getElementById("hero-email").href = `mailto:${c.contact.email}`;
+  const heroEmail = document.getElementById("hero-email");
+  if (c.contact.email) {
+    email.textContent = c.contact.email;
+    email.href = heroEmail.href = `mailto:${c.contact.email}`;
+  } else {
+    email.remove();
+    heroEmail.remove();
+  }
 
   const links = document.getElementById("links");
   [
@@ -88,4 +105,9 @@
     li.append(a);
     links.append(li);
   });
+
+  if (!c.ventures.length) removeSection("ventures");
+  if (!c.services.length) removeSection("help");
+  if (!c.about.length && !c.facts.length) removeSection("about");
+  if (!c.contact.email && !links.children.length) removeSection("contact");
 })();

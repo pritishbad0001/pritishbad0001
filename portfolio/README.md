@@ -5,9 +5,9 @@ Plain HTML, CSS and JavaScript, with no build step.
 
 ## Edit the text
 
-All the words on the page are in `content.js`. Anything marked `SAMPLE` is
-placeholder text: replace it with your own. Add or remove ventures and services
-by adding or removing items in those lists.
+All the words on the page are in `content.js`. Add or remove ventures and
+services by adding or removing items in those lists. Leave a value empty (`""`
+or `[]`) and the page hides that part, including its menu link.
 
 ## Run it
 
